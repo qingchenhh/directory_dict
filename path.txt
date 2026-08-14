@@ -323,6 +323,7 @@
 /TechnologySamples/
 /WarehouseWeb/
 /opc/
+/sysConfig/
 /wps/
 /.env/
 /.git/
@@ -1567,6 +1568,8 @@
 /heapdump/
 /heapdump//
 //;//heapdump?aa=bbbb
+/FileService.asmx
+/file/FileService.asmx
 /services/ws?wsdl
 /ws?wsdl
 /actuator/env;.js
@@ -2652,6 +2655,7 @@
 /processRequest.asmx
 /progress.asmx
 /services
+/API?wsdl
 /search.asmx
 /services/forms/formapi.asmx
 /services/locatorSearch.asmx
