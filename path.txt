@@ -6,6 +6,7 @@
 /WebReport/
 /geoserver/
 /axis/
+/axis2/
 /editors/
 /zentao/
 /editor/
